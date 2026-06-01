@@ -1,0 +1,12 @@
+{
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.formatOnSave": true,
+  "files.autoSave": "onFocusChange",
+  "markdown.preview.breaks": true,
+  "markdown.extension.toc.updateOnSave": true,
+  "workbench.startupEditor": "none",
+  "editor.wordWrap": "on",
+  "editor.minimap.enabled": false,
+  "git.enableSmartCommit": true
+}

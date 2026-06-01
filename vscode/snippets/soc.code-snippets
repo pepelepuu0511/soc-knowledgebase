@@ -1,0 +1,50 @@
+{
+  "SOC Daily Learning Template": {
+    "prefix": "daily",
+    "body": [
+      "# Session: ${1:Title}",
+      "",
+      "## Objective",
+      "$2",
+      "",
+      "## Actions",
+      "- $3",
+      "",
+      "## Observations",
+      "- $4",
+      "",
+      "## Issues",
+      "- $5",
+      "",
+      "## Fixes",
+      "- $6",
+      "",
+      "## Queries / Commands",
+      "```",
+      "$7",
+      "```",
+      "",
+      "## Next Steps",
+      "- $8"
+    ],
+    "description": "SOC Daily Learning Template"
+  },
+  "SPL Code Block": {
+    "prefix": "spl",
+    "body": [
+      "```spl",
+      "$1",
+      "```"
+    ],
+    "description": "SPL code block"
+  },
+  "Python Code Block": {
+    "prefix": "pycode",
+    "body": [
+      "```python",
+      "$1",
+      "```"
+    ],
+    "description": "Python code block"
+  }
+}

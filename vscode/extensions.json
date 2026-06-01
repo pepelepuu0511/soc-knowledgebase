@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "yzhang.markdown-all-in-one",
+    "ms-python.python",
+    "ms-vscode.powershell",
+    "github.vscode-github-actions",
+    "eamodio.gitlens"
+  ]
+}
